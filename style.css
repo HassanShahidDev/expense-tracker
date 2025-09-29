@@ -1,0 +1,5 @@
+body{font-family:Arial;padding:40px;background:#f9f9f9}
+.tracker{max-width:520px;margin:0 auto;background:#fff;padding:16px;border-radius:10px}
+input{padding:8px;margin-right:8px}
+button{padding:8px}
+li{display:flex;justify-content:space-between;padding:8px;border-bottom:1px solid #eee}
